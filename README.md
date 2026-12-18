@@ -29,7 +29,4 @@ I have started my Generative AI Internship to gain practical knowledge and hands
 - Build AI-powered applications.
 - Gain practical experience with LangChain and LLMs.
 
-## Author
-Gummadi Annamani
 
-B.Tech – Computer Science and Engineering
