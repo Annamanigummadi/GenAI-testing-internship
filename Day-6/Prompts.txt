@@ -1,0 +1,39 @@
+1:import langchain and required function 
+2:use dotenv
+3:mention the model name
+4:supply prompt
+5:show result
+
+Prompts:
+1.Static Prompt
+2.Dynamic Prompt
+
+Prompt:Input from the user
+Ex 1:
+prompt 1:Hey chatgpt,give me the reason of hair fail
+
+prompt 2:Hey Chatgpt behave like the ecpert dermatologist,
+         analyze and give the reason of hairfall.
+
+Ex 2:
+
+prompt1:WAP to sort an array
+
+prompt 2:Hey llm,you are the java developer,write a programme to sort an array
+
+#prompt 1 = list of tuples
+# prompt2 = [] #list of dictionary
+# prompt3 =  #prompt template
+# prompt4 =      #Dynamic prompt
+
+Today topics covered:
+Prompts
+ 1. Static Prompt
+  2. Dynamic Prompt
+
+Dynamic PROMPT IMPLEMENTATION TYPES
+list of tuples
+list of dictionary
+chatprompttemplate
+semidynamic prompt
+prompt history
