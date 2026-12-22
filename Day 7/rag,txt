@@ -1,0 +1,45 @@
+task:create genai model using ChatPrompttemplate 
+and deploy over streAMLIT and include a dropdown
+Today topic:
+RAG(Retrieval Augmented Generation):
+
+limitation of genai based app
+1.Personal data
+2.local data
+3.realtime data
+
+RAG Pipelines:
+ document-->LLM Process document(based on user query)-->output
+
+ step 1:upload document(excel file,text file,pdf)
+ step 2:Convert vector embeddings
+ ex:Initially
+    apple  1 
+    phone  2 
+    city   3 
+
+    apple phone-->[222,234....]
+    apple fruit-->[345,357....]
+step 3:Chunking
+step 4:similarity search
+step 5:Retrieval
+
+A.Document loaders()
+   PDF loader
+   Web loader
+   Excel
+   csv
+   Directory loader
+   
+B.text splitters(chunking)
+   RecursiveTextSplitter
+   Semantic TextSplitter
+   Len based text splitter
+ Chunk Size: The number of characters in each small text part.
+ Chunk Overlap: The number of characters repeated between two chunks.
+C.Embeddings
+D.Vector Embeddings
+E.Similarity search
+F.Building RAG Applications
+G.Agentic RAG
+
